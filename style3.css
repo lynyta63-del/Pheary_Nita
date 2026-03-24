@@ -1,0 +1,306 @@
+/* Custom Colors & Settings */
+:root {
+    --teal-color: #00f2c3;
+    --dark-bg: #0a0a0a;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--dark-bg);
+    overflow-x: hidden;
+
+}
+
+.text-teal {
+    color: var(--teal-color);
+}
+
+.bg-dark-custom {
+    background-color: var(--dark-bg);
+}
+
+.text-secondary-custom {
+    color: #a0a0a0;
+}
+
+/* Navbar links */
+.nav-link {
+    color: #fff !important;
+    font-weight: 400;
+}
+
+.nav-link.active {
+    color: var(--teal-color) !important;
+}
+
+/* Profile Image Styling & Animation */
+.profile-img-container {
+    position: relative;
+    width: 350px;
+    height: 350px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 10;
+}
+
+/* រង្វង់វិលជុំវិញរូបភាព */
+.rotating-border {
+    position: absolute;
+    width: 330px;
+    height: 330px;
+    border: 3px solid transparent;
+    border-top-color: var(--teal-color);
+    border-bottom-color: var(--teal-color);
+    border-radius: 50%;
+    animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Button Styling */
+.btn-teal {
+    background-color: var(--teal-color);
+    color: #000;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-teal:hover {
+    background-color: #00d4aa;
+    box-shadow: 0 0 15px rgba(0, 242, 195, 0.4);
+}
+
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* Hero text size adjust */
+h1.display-1 {
+    letter-spacing: -2px;
+}
+
+
+/* ពណ៌សម្រាប់អត្ថបទជំនួយ */
+.text-secondary-custom {
+    color: #b0b0b0;
+    line-height: 1.8;
+}
+
+.text-teal {
+    color: #00f2c3;
+}
+
+/* ប៊ូតុង Contact Me */
+.btn-outline-teal {
+    color: #fff;
+    border: 2px solid #333;
+    transition: 0.3s;
+}
+
+.btn-outline-teal:hover {
+    border-color: #00f2c3;
+    color: #00f2c3;
+}
+
+/* គ្រាប់ Skills (Badges) */
+.skill-badge {
+    background-color: transparent;
+    border: 1px solid #333;
+    color: #00f2c3;
+    padding: 6px 15px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* បន្ថែម Animation បន្តិចពេលយើង Hover លើ Skill */
+.skill-badge:hover {
+    background-color: rgba(0, 242, 195, 0.1);
+    border-color: #00f2c3;
+    transform: translateY(-3px);
+}
+
+/* រូបភាពខាងស្ដាំ */
+.about-img-box img {
+    max-width: 80%;
+    border: 1px solid #333;
+    background: #1a1a1a;
+    padding: 10px;
+}
+
+/*--Project--*/
+/* Project Card Styling */
+.project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+/* ស្រទាប់ខ្មៅពីលើរូបភាព (Overlay) */
+.project-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    /* ខ្មៅព្រាល */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    opacity: 0;
+    /* លាក់វាមុនពេល Hover */
+    transition: opacity 0.4s ease;
+}
+
+.overlay-content h5 {
+    color: #00f2c3;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.overlay-content p {
+    color: #ccc;
+    font-size: 0.9rem;
+}
+
+/* Hover Effects */
+.project-card:hover .project-overlay {
+    opacity: 1;
+    /* បង្ហាញអត្ថបទ */
+}
+
+.project-card:hover img {
+    transform: scale(1.1);
+    /* រីករូបភាពបន្តិច */
+}
+
+/* កែសម្រួលពណ៌ប៊ូតុងតូច */
+.btn-teal {
+    background-color: #00f2c3;
+    border: none;
+    color: #000;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+
+
+/* ពណ៌ Teal ដូចក្នុងរូបភាព */
+.text-teal {
+    color: #00f2c3;
+}
+
+.btn-teal {
+    background-color: #00f2c3;
+    color: #000;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-teal:hover {
+    background-color: #00d4aa;
+    transform: translateY(-2px);
+}
+
+
+/* រចនាប័ទ្មសម្រាប់ Input Form */
+.custom-input {
+    background-color: transparent !important;
+    border: 2px solid #333 !important;
+    color: #fff !important;
+    padding: 12px 15px;
+    border-radius: 8px;
+}
+
+.custom-input:focus {
+    border-color: #00f2c3 !important;
+    box-shadow: none;
+}
+
+/* ពណ៌អក្សរ Placeholder */
+.custom-input::placeholder {
+    color: #666;
+}
+
+/* ពណ៌អក្សរព័ត៌មាន (Secondary) */
+.text-secondary-custom {
+    color: #b0b0b0;
+    font-size: 1rem;
+}
+
+
+
+body {
+    background-color: #212529;
+    font-family: sans-serif;
+    padding: 50px;
+}
+
+/* រចនាប្រអប់ពណ៌ខៀវ Teal */
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #00f2c3;
+    /* ពណ៌ខៀវដូចក្នុងរូបភាព */
+    color: #000;
+    /* ពណ៌ Icon ខ្មៅ */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    /* កុំឱ្យវាខ្ជិលពេលអក្សរវែង */
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact-text {
+    color: #b0b0b0;
+    margin-left: 15px;
+    font-size: 1.1rem;
+}
